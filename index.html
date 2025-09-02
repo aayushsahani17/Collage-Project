@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Smart Student Success Portal</title>
+  <meta name="description" content="Academics + Careers — AI powered student portal" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container" role="main">
+
+    <!-- NAV -->
+    <header class="nav" aria-label="Main navigation">
+      <a href="#" class="brand" aria-label="Smart Student Success Portal">
+        <div class="logo"><img src="Screenshot_2025-09-03_at_12.44.22_AM-removebg-preview.png" style="width: 50px;"></div>
+        <div>
+          <h1>Smart Student Portal</h1>
+          <p class="muted">Academics · Careers · AI</p>
+        </div>
+      </a>
+
+      <div style="display:flex;align-items:center;gap:8px">
+        <nav class="nav-links" aria-label="Primary">
+          <a href="#resources">Resources</a>
+          <a href="#courses">Courses</a>
+          <a href="#jobs">Jobs</a>
+          <a href="ai-academic.html" class="primary">AI Assistant</a>
+        </nav>
+
+       
+      </div>
+       <div class="auth-buttons" role="group" aria-label="Auth">
+          <a href="#" class="login" id="openLogin">Login</a>
+          <a href="#" class="signup" id="openSignup">Signup</a>
+        </div>
+    </header>
+
+    <!-- TOP GRID -->
+    <section class="top-grid">
+      <!-- HERO -->
+      <div class="hero-card hero" aria-labelledby="hero-title">
+        <h2 id="hero-title">Study Better. Prepare Smarter. Succeed Faster.</h2>
+        <p>Notes, PYQs, doubt forum, internship listings, resume builder — all in one AI-powered student portal.</p>
+
+        <div class="cta-row">
+          <a href="#" class="btn primary" id="ctaSignup">Get Started</a>
+          <a href="#courses" class="btn ghost">Explore Courses</a>
+        </div>
+
+        <div style="margin-top:18px" class="panel" aria-labelledby="demo-title">
+          <h3 id="demo-title">Quick Demo & Tools</h3>
+          <p class="muted">Try AI Exam Helper → Ask subject questions, get tailored study plans and PYQ recommendations.</p>
+        </div>
+
+        <!-- FEATURE ROW -->
+        <div class="features" style="margin-top:18px">
+          <div class="card">
+            <h4>Resources Library</h4>
+            <p>Upload & search notes, filter by tags and subjects.</p>
+          </div>
+          <div class="card">
+            <h4>Doubt Forum</h4>
+            <p>Peer Q&amp;A with faculty moderation and verified answers.</p>
+          </div>
+          <div class="card ai">
+            <h4>AI Academic Assistant</h4>
+            <p>Instant solutions, personalized study plans, resume suggestions and interview prep.</p>
+            <p class="muted" style="margin-top:8px">Click the AI Assistant button in the nav to try it.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- SNAPSHOT / NOTICES PANEL -->
+      <aside class="panel" aria-labelledby="snapshot-title">
+        <h3 id="snapshot-title">Platform Snapshot & Notices</h3>
+        <p class="muted" style="margin:0 0 8px 0">College notices, deadlines & quick updates. Add notice (admin) → will persist locally.</p>
+
+        <div class="notices" id="noticesList" aria-live="polite">
+          <!-- dynamic notices -->
+        </div>
+
+        <div class="notice-input" style="margin-top:8px">
+          <input id="noticeText" type="text" placeholder="Add a short notice (e.g., Exam on 25 Sept)"/>
+          <button id="addNoticeBtn" title="Add notice">Add</button>
+        </div>
+
+        <div style="margin-top:12px;color:var(--muted);font-size:13px">
+          <strong>Students:</strong> Upload/download notes, track applications. <br/>
+          <strong>Faculty:</strong> Post resources &amp; jobs. <br/>
+          <strong>Admin:</strong> Manage roles, analytics, and content.
+        </div>
+      </aside>
+    </section>
+
+    <!-- COURSES -->
+    <section id="courses" class="courses" aria-label="Courses">
+      <h2>Courses — Choose to View Notes & PYQs</h2>
+      <div class="course-grid">
+        <div class="course" role="button" tabindex="0" onclick="openCourse('BCA')" onkeypress="if(event.key==='Enter')openCourse('BCA')">
+          <h3>BCA</h3>
+          <p class="muted">Notes · Previous Year Questions · Resources</p>
+        </div>
+
+        <div class="course" role="button" tabindex="0" onclick="openCourse('BCom')" onkeypress="if(event.key==='Enter')openCourse('BCom')">
+          <h3>BCom</h3>
+          <p class="muted">Notes · PYQs · Reference Material</p>
+        </div>
+
+        <div class="course" role="button" tabindex="0" onclick="openCourse('Mass Communication')" onkeypress="if(event.key==='Enter')openCourse('Mass Communication')">
+          <h3>Mass Communication</h3>
+          <p class="muted">Notes · PYQs · Projects</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- JOBS / CTA -->
+    <section id="jobs" style="margin-top:20px">
+      <div class="panel">
+        <h3>Job & Internship Board</h3>
+        <p class="muted">Centralized postings from placement cell and faculty. Apply & track status.</p>
+      </div>
+    </section>
+
+ 
+    <footer>
+      <div style="display:flex;flex-direction:column;gap:8px;min-width:240px">
+        <p><strong>Smart Student Portal</strong> — Academics + Careers</p>
+        <p class="muted">Group: Aayush Sahani, [Member 2], [Member 3]</p>
+        <p class="muted" style="margin-top:8px">Made for college students — notes, PYQs, placements & AI help.</p>
+      </div>
+
+      <div class="footer-sections" style="flex:1;justify-content:space-between">
+        <div class="footer-section">
+          <h5>Quick Links</h5>
+          <a href="#courses">Courses</a>
+          <a href="#resources">Resources</a>
+          <a href="#jobs">Jobs</a>
+          <a href="ai-academic.html">AI Assistant</a>
+        </div>
+
+        <div class="footer-section">
+          <h5>Resources</h5>
+          <a href="academics.html">Academics</a>
+          <a href="career.html">Careers</a>
+          <a href="resources.html">Study Materials</a>
+          <a href="contact.html">Contact</a>
+        </div>
+
+        <div class="footer-section">
+          <h5>Legal</h5>
+          <a href="privacy.html">Privacy</a>
+          <a href="terms.html">Terms</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+
+  <div id="modalCourseBackdrop" class="modal-backdrop" aria-hidden="true">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalCourseTitle">
+      <div style="display:flex;justify-content:space-between;align-items:center">
+        <h3 id="modalCourseTitle">Course</h3>
+        <button onclick="closeCourseModal()" aria-label="Close" style="background:transparent;border:0;color:var(--muted);font-weight:700;cursor:pointer">Close ✕</button>
+      </div>
+      <p id="modalCourseDesc" class="muted" style="margin-top:6px">Select an option to view notes, PYQs or resources.</p>
+      <div class="options" style="margin-top:12px">
+        <button class="opt" onclick="openResource('notes')">Notes</button>
+        <button class="opt" onclick="openResource('pyqs')">Previous Year Questions</button>
+        <button class="opt" onclick="openResource('projects')">Projects & Assignments</button>
+        <button class="opt" onclick="openResource('extras')">Reference & Extras</button>
+      </div>
+      <div id="courseContent" style="margin-top:14px"></div>
+    </div>
+  </div>
+
+
+  <div id="modalAuthBackdrop" class="modal-backdrop" aria-hidden="true">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="authTitle">
+      <div style="display:flex;justify-content:space-between;align-items:center">
+        <h3 id="authTitle">Login</h3>
+        <button onclick="closeAuthModal()" aria-label="Close" style="background:transparent;border:0;color:var(--muted);font-weight:700;cursor:pointer">Close ✕</button>
+      </div>
+
+      <div id="authForms" style="margin-top:10px">
+      
+        <div id="loginForm">
+          <div class="form-row">
+            <input id="loginEmail" type="email" placeholder="Email" />
+            <input id="loginPass" type="password" placeholder="Password" />
+            <button class="btn primary" onclick="fakeLogin()">Login</button>
+            <a href="#" onclick="showSignup()" class="muted" style="text-decoration:underline;cursor:pointer">Don't have an account? Signup</a>
+          </div>
+        </div>
+
+        <div id="signupForm" style="display:none">
+          <div class="form-row">
+            <input id="suName" type="text" placeholder="Full name" />
+            <input id="suEmail" type="email" placeholder="Email" />
+            <input id="suPass" type="password" placeholder="Password" />
+            <button class="btn primary" onclick="fakeSignup()">Create account</button>
+            <a href="#" onclick="showLogin()" class="muted" style="text-decoration:underline;cursor:pointer">Already have an account? Login</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</body>
+<script src="app.js"></script>
+</html>
